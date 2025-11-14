@@ -1,0 +1,260 @@
+{
+ "entityType": "workflow",
+ "data": {
+  "testedAt": "2025-11-14T08:25:39.072Z",
+  "publishedAt": "2025-11-14T08:25:43.095Z",
+  "createdAt": "2025-11-14T08:23:14.739Z",
+  "updatedAt": "2025-11-14T08:25:43.108016Z",
+  "isDeleted": false,
+  "entityId": "bf09656f-3dd8-4f38-bcc2-0fb60fb3747e",
+  "name": "w3",
+  "commitId": "commit-1a5ecf84-da3e-4443-974f-fef292f9cd68",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": true,
+  "commitInfo": {
+   "title": "Forked from 0.10",
+   "description": "v2",
+   "timeStamp": "2025-11-14T08:25:43.091Z"
+  },
+  "startNode": "n_FbWD4e",
+  "version": "0.20",
+  "description": "",
+  "trigger": {
+   "apiNode": "1"
+  },
+  "nodes": [
+   {
+    "position": {
+     "x": 700.796875,
+     "y": 0
+    },
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "1",
+    "type": "trigger",
+    "data": {
+     "settings": {
+      "durationValue": 0,
+      "authType": "private",
+      "cacheKeys": "",
+      "isEnabled": true,
+      "cacheEnabled": false,
+      "durationUnit": "d"
+     },
+     "nodeType": "apiTrigger",
+     "name": "Trigger",
+     "runInLoop": {
+      
+     },
+     "blockName": "trigger",
+     "testedAt": "0001-01-01T00:00:00Z"
+    }
+   },
+   {
+    "position": {
+     "y": 130,
+     "x": 700.796875
+    },
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "n_HLVuEQ",
+    "type": "addNode",
+    "data": {
+     "nodeType": "addNodeMd",
+     "runInLoop": {
+      
+     },
+     "testedAt": "0001-01-01T00:00:00Z"
+    }
+   },
+   {
+    "position": {
+     "x": 700.796875,
+     "y": 410
+    },
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "n_4XvpbM",
+    "type": "responseNode",
+    "data": {
+     "input": {
+      "key_0": {
+       "value": 12,
+       "executedValue": 12,
+       "name": "key_0",
+       "dataType": "numeric"
+      }
+     },
+     "executedValue": {
+      "error": "",
+      "output": {
+       "key_0": 12
+      }
+     },
+     "settings": {
+      "timeoutAsync": 20,
+      "errorContinue": false,
+      "timeout": 10
+     },
+     "nodeType": "responseNode",
+     "entity": "responseNode",
+     "entityId": "n_4XvpbM",
+     "status": "success",
+     "name": "Response",
+     "runInLoop": {
+      
+     },
+     "blockName": "response",
+     "testedAt": "0001-01-01T00:00:00Z"
+    }
+   },
+   {
+    "position": {
+     "x": 700.796875,
+     "y": 540
+    },
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "n_uUcJ4g",
+    "type": "addNode",
+    "data": {
+     "nodeType": "addNodeMd",
+     "runInLoop": {
+      
+     },
+     "testedAt": "0001-01-01T00:00:00Z"
+    }
+   },
+   {
+    "position": {
+     "x": 700.796875,
+     "y": 205
+    },
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "n_FbWD4e",
+    "type": "codeNode",
+    "data": {
+     "input": {
+      "snippet": {
+       "value": "2"
+      },
+      "language": {
+       "value": "JS"
+      }
+     },
+     "executedValue": {
+      "error": "",
+      "output": 2
+     },
+     "settings": {
+      "timeout": 10,
+      "timeoutAsync": 20,
+      "errorContinue": false
+     },
+     "nodeType": "codeNode",
+     "entity": "codeNode",
+     "entityId": "n_FbWD4e",
+     "status": "success",
+     "name": "Code",
+     "runInLoop": {
+      
+     },
+     "blockName": "code",
+     "testedAt": "2025-11-14T08:25:39.072Z"
+    }
+   },
+   {
+    "position": {
+     "x": 700.796875,
+     "y": 335
+    },
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "n_srG9Im",
+    "type": "addNode",
+    "data": {
+     "nodeType": "addNodeMd",
+     "runInLoop": {
+      
+     },
+     "testedAt": "0001-01-01T00:00:00Z"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "e_5H2fZB",
+    "source": "1",
+    "target": "n_HLVuEQ",
+    "data": {
+     "edgeType": "then"
+    },
+    "type": "smoothEdge"
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "e_bv3v3f",
+    "source": "n_4XvpbM",
+    "target": "n_uUcJ4g",
+    "data": {
+     "edgeType": "then"
+    },
+    "type": "smoothEdge"
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "e_ZYi04P",
+    "source": "n_srG9Im",
+    "target": "n_4XvpbM",
+    "data": {
+     "edgeType": "then"
+    },
+    "type": "smoothEdge"
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "e_gsYPGX",
+    "source": "n_FbWD4e",
+    "target": "n_srG9Im",
+    "data": {
+     "edgeType": "then"
+    },
+    "type": "smoothEdge"
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "e_mKT2Uh",
+    "source": "n_HLVuEQ",
+    "target": "n_FbWD4e",
+    "data": {
+     "edgeType": "then"
+    },
+    "type": "smoothEdge"
+   }
+  ],
+  "isEnabled": true,
+  "settings": {
+   "timezone": "Asia/Calcutta",
+   "dateFormat": "in"
+  },
+  "isDemo": false
+ }
+}

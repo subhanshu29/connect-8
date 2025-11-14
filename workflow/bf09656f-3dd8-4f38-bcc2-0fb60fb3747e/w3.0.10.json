@@ -1,0 +1,179 @@
+{
+ "entityType": "workflow",
+ "live": true,
+ "data": {
+  "testedAt": "2025-11-14T08:23:29.439Z",
+  "publishedAt": "2025-11-14T08:23:32.933Z",
+  "createdAt": "2025-11-14T08:23:14.739Z",
+  "updatedAt": "2025-11-14T08:25:52.819922Z",
+  "isDeleted": false,
+  "entityId": "bf09656f-3dd8-4f38-bcc2-0fb60fb3747e",
+  "name": "w3",
+  "commitId": "commit-1a28e3a3-a078-47bf-aada-6703b00b64a7",
+  "status": "archived",
+  "lastVersion": "draft",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Forked from 0.10",
+   "description": "archived",
+   "timeStamp": "2025-11-14T08:25:52.813Z"
+  },
+  "startNode": "n_4XvpbM",
+  "version": "0.10",
+  "description": "",
+  "trigger": {
+   "apiNode": "1"
+  },
+  "nodes": [
+   {
+    "position": {
+     "x": 700.796875,
+     "y": 0
+    },
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "1",
+    "type": "trigger",
+    "data": {
+     "settings": {
+      "cacheKeys": "",
+      "isEnabled": true,
+      "cacheEnabled": false,
+      "durationUnit": "d",
+      "durationValue": 0,
+      "authType": "private"
+     },
+     "nodeType": "apiTrigger",
+     "name": "Trigger",
+     "runInLoop": {
+      
+     },
+     "blockName": "trigger",
+     "testedAt": "0001-01-01T00:00:00Z"
+    }
+   },
+   {
+    "position": {
+     "x": 700.796875,
+     "y": 130
+    },
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "n_HLVuEQ",
+    "type": "addNode",
+    "data": {
+     "nodeType": "addNodeMd",
+     "runInLoop": {
+      
+     },
+     "testedAt": "0001-01-01T00:00:00Z"
+    }
+   },
+   {
+    "position": {
+     "x": 700.796875,
+     "y": 205
+    },
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "n_4XvpbM",
+    "type": "responseNode",
+    "data": {
+     "input": {
+      "key_0": {
+       "value": 12,
+       "executedValue": 12,
+       "name": "key_0",
+       "dataType": "numeric"
+      }
+     },
+     "executedValue": {
+      "error": "",
+      "output": {
+       "key_0": 12
+      }
+     },
+     "settings": {
+      "timeoutAsync": 20,
+      "errorContinue": false,
+      "timeout": 10
+     },
+     "nodeType": "responseNode",
+     "entity": "responseNode",
+     "entityId": "n_4XvpbM",
+     "status": "success",
+     "name": "Response",
+     "runInLoop": {
+      
+     },
+     "blockName": "response",
+     "testedAt": "2025-11-14T08:23:29.439Z"
+    }
+   },
+   {
+    "position": {
+     "x": 700.796875,
+     "y": 335
+    },
+    "sourcePosition": "bottom",
+    "targetPosition": "top",
+    "id": "n_uUcJ4g",
+    "type": "addNode",
+    "data": {
+     "nodeType": "addNodeMd",
+     "runInLoop": {
+      
+     },
+     "testedAt": "0001-01-01T00:00:00Z"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "e_5H2fZB",
+    "source": "1",
+    "target": "n_HLVuEQ",
+    "data": {
+     "edgeType": "then"
+    },
+    "type": "smoothEdge"
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "e_bv3v3f",
+    "source": "n_4XvpbM",
+    "target": "n_uUcJ4g",
+    "data": {
+     "edgeType": "then"
+    },
+    "type": "smoothEdge"
+   },
+   {
+    "style": {
+     "stroke": "gray",
+     "strokeWidth": 1
+    },
+    "id": "e_8P0DUO",
+    "source": "n_HLVuEQ",
+    "target": "n_4XvpbM",
+    "data": {
+     "edgeType": "then"
+    },
+    "type": "smoothEdge"
+   }
+  ],
+  "isEnabled": true,
+  "settings": {
+   "timezone": "Asia/Calcutta",
+   "dateFormat": "in"
+  },
+  "isDemo": false
+ }
+}
